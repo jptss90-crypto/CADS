@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
+#container {
+    width: 100vw;
+    height: 100vh;
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#container .cards {
+    display: flex;
+    gap: 24px;
+
+    margin-top: 32px;
+
+}
+
+#container .cards .card {
+    width: 300px;
+    height: 380px;
+    overflow: hidden;
+
+
+    position: relative;
+}
+
+.cards .card .overlay {
+    padding: 24px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height:auto;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(10px);
